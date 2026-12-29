@@ -1,0 +1,87 @@
+{
+  "synthetic": {
+    "adapter": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+    "bypass": {
+      "count": 267315,
+      "max": 0.0,
+      "mean": 0.0,
+      "over_1": 0
+    },
+    "tiling": {
+      "0.5": {
+        "count": 267315,
+        "max": 0.0,
+        "mean": 0.0,
+        "over_1": 0
+      },
+      "0.75": {
+        "count": 267315,
+        "max": 0.0,
+        "mean": 0.0,
+        "over_1": 0
+      },
+      "0.875": {
+        "count": 267315,
+        "max": 0.0,
+        "mean": 0.0,
+        "over_1": 0
+      },
+      "1.0": {
+        "count": 267315,
+        "max": 0.0,
+        "mean": 0.0,
+        "over_1": 0
+      }
+    },
+    "sharp_minus2_equal": true,
+    "flat": {
+      "count": 267315,
+      "max": 0.0,
+      "mean": 0.0,
+      "over_1": 0
+    },
+    "bayer_phases": 4
+  },
+  "recorded_inputs": {
+    "5DII": {
+      "gain": {
+        "count": 19591,
+        "max": 7.152557373046875e-07,
+        "mean": 1.3003584911554199e-07,
+        "over_1": 0
+      },
+      "tile_base": {
+        "count": 58773,
+        "max": 0.001220703125,
+        "mean": 8.73327015909596e-05,
+        "over_1": 0
+      },
+      "sharp": {
+        "count": 58773,
+        "max": 0.000244140625,
+        "mean": 1.6507572949499557e-05,
+        "over_1": 0
+      }
+    },
+    "DP1M": {
+      "gain": {
+        "count": 13920,
+        "max": 7.152557373046875e-07,
+        "mean": 1.2942386427144896e-07,
+        "over_1": 0
+      },
+      "tile_base": {
+        "count": 41760,
+        "max": 0.001220703125,
+        "mean": 8.715998624019696e-05,
+        "over_1": 0
+      },
+      "sharp": {
+        "count": 41760,
+        "max": 0.000244140625,
+        "mean": 1.660672184151251e-05,
+        "over_1": 0
+      }
+    }
+  }
+}

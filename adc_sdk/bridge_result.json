@@ -1,0 +1,64 @@
+{
+  "ready": {
+    "ready": true,
+    "pid": 63948,
+    "linear": false
+  },
+  "operations": [
+    {
+      "op": "reference",
+      "id": 1,
+      "success": true,
+      "job": 1
+    },
+    {
+      "op": "decode",
+      "id": 2,
+      "success": true,
+      "job": 2
+    },
+    {
+      "op": "encode",
+      "id": 3,
+      "success": true,
+      "job": 3
+    },
+    {
+      "op": "save",
+      "id": 4,
+      "success": true,
+      "job": null
+    },
+    {
+      "op": "save",
+      "id": 5,
+      "success": false,
+      "job": null
+    },
+    {
+      "op": "release",
+      "id": 6,
+      "success": true,
+      "job": null
+    },
+    {
+      "op": "preview",
+      "id": 7,
+      "success": true,
+      "job": 3
+    },
+    {
+      "op": "convert",
+      "id": 8,
+      "success": true,
+      "job": 4
+    },
+    {
+      "op": "close",
+      "id": 9,
+      "success": true,
+      "job": null
+    }
+  ],
+  "clean_exit": true
+}

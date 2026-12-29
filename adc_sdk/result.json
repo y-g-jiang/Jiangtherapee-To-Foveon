@@ -1,0 +1,571 @@
+{
+  "adc_sha256": "6fd0af0d40e72ab634460fd00085a035ae7d5048bc69fbd19ae926c7e904e8a1",
+  "libraw": [
+    0,
+    22,
+    1
+  ],
+  "source": "D:\\RAW_rack69\\record_2614_P2630831.RW2",
+  "source_sha256": "81fab118683d66d887fa5046aa8e8505f900a59e5d48671d7df268c694998452",
+  "jsr": "E:\\Workspaces\\JSR_V19_2_1\\verification\\rack69\\JSR_Classic2x_record_2614_P2630831_未去伪影.dng",
+  "jsr_sha256": "a623fac2489c9f59a42078192cd9e8d906351e2f34b686cb691c0d8a0cbb8c1f",
+  "jsr_input": {
+    "bytes": 193299377,
+    "camera": "DC-S5M2",
+    "profile": null,
+    "baseline": "193/100",
+    "orientation": 1,
+    "cfa_hw": [
+      8016,
+      12016
+    ],
+    "compression": 7,
+    "preview_hw": [
+      [
+        8016,
+        12016
+      ]
+    ],
+    "missing_profile_codes": [
+      50722,
+      50727,
+      50779,
+      50932,
+      50936,
+      50937,
+      50938,
+      50939,
+      50941,
+      50942,
+      50964,
+      50965,
+      50981,
+      50982
+    ],
+    "private_bytes": 0,
+    "opcode3_bytes": 0,
+    "noise_profile": false,
+    "new_digest": false,
+    "software": "JSR V19.2.1"
+  },
+  "ref_seconds": 1.348,
+  "ref_adc": {
+    "bytes": 23153204,
+    "camera": "Panasonic DC-S5M2",
+    "profile": "Adobe Standard",
+    "baseline": "-1/20",
+    "orientation": 1,
+    "cfa_hw": [
+      4008,
+      6008
+    ],
+    "compression": 7,
+    "preview_hw": [
+      [
+        171,
+        256
+      ],
+      [
+        683,
+        1024
+      ]
+    ],
+    "missing_profile_codes": [],
+    "private_bytes": 565054,
+    "opcode3_bytes": 184,
+    "noise_profile": true,
+    "new_digest": true,
+    "software": "Adobe DNG Converter 18.7 (Windows)"
+  },
+  "rw2_vs_adc": {
+    "before": {
+      "white": 16319,
+      "black": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "cfa": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "visible_hw": [
+        4008,
+        6008
+      ]
+    },
+    "after": {
+      "white": 16383,
+      "black": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "cfa": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "visible_hw": [
+        4008,
+        6008
+      ]
+    },
+    "samples": 24080064,
+    "different": 0,
+    "max_delta": 0
+  },
+  "direct": {
+    "adc_seconds": 3.471,
+    "input": {
+      "bytes": 193299377,
+      "camera": "DC-S5M2",
+      "profile": null,
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 7,
+      "preview_hw": [
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [
+        50722,
+        50727,
+        50779,
+        50932,
+        50936,
+        50937,
+        50938,
+        50939,
+        50941,
+        50942,
+        50964,
+        50965,
+        50981,
+        50982
+      ],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": false,
+      "new_digest": false,
+      "software": "JSR V19.2.1"
+    },
+    "same_noise_as_ref": false,
+    "dng": {
+      "bytes": 125106758,
+      "camera": "DC-S5M2",
+      "profile": "Embedded",
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 7,
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ],
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [
+        50722,
+        50779,
+        50932,
+        50937,
+        50938,
+        50939,
+        50942,
+        50964,
+        50965,
+        50981,
+        50982
+      ],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": false,
+      "new_digest": true,
+      "software": "Adobe DNG Converter 18.7 (Windows)"
+    },
+    "vs_jsr": {
+      "before": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "after": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "samples": 96320256,
+      "different": 0,
+      "max_delta": 0
+    },
+    "same_as_ref": {
+      "UniqueCameraModel": false,
+      "ColorMatrix1": false,
+      "ColorMatrix2": false,
+      "AnalogBalance": true,
+      "AsShotNeutral": true,
+      "CalibrationIlluminant1": false,
+      "CalibrationIlluminant2": false,
+      "ProfileCalibrationSignature": false,
+      "ProfileName": false,
+      "ProfileHueSatMapDims": false,
+      "ProfileHueSatMapData1": false,
+      "ProfileHueSatMapData2": false,
+      "ProfileEmbedPolicy": true,
+      "ProfileCopyright": false,
+      "ForwardMatrix1": false,
+      "ForwardMatrix2": false,
+      "ProfileLookTableDims": false,
+      "ProfileLookTableData": false
+    }
+  },
+  "id_only": {
+    "adc_seconds": 3.494,
+    "input": {
+      "bytes": 193299396,
+      "camera": "Panasonic DC-S5M2",
+      "profile": null,
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 7,
+      "preview_hw": [
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [
+        50722,
+        50727,
+        50779,
+        50932,
+        50936,
+        50937,
+        50938,
+        50939,
+        50941,
+        50942,
+        50964,
+        50965,
+        50981,
+        50982
+      ],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": false,
+      "new_digest": false,
+      "software": "JSR V19.2.1"
+    },
+    "same_noise_as_ref": true,
+    "dng": {
+      "bytes": 125533828,
+      "camera": "Panasonic DC-S5M2",
+      "profile": "Adobe Standard",
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 7,
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ],
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": true,
+      "new_digest": true,
+      "software": "Adobe DNG Converter 18.7 (Windows)"
+    },
+    "vs_jsr": {
+      "before": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "after": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "samples": 96320256,
+      "different": 0,
+      "max_delta": 0
+    },
+    "same_as_ref": {
+      "UniqueCameraModel": true,
+      "ColorMatrix1": true,
+      "ColorMatrix2": true,
+      "AnalogBalance": true,
+      "AsShotNeutral": true,
+      "CalibrationIlluminant1": true,
+      "CalibrationIlluminant2": true,
+      "ProfileCalibrationSignature": true,
+      "ProfileName": true,
+      "ProfileHueSatMapDims": true,
+      "ProfileHueSatMapData1": true,
+      "ProfileHueSatMapData2": true,
+      "ProfileEmbedPolicy": true,
+      "ProfileCopyright": true,
+      "ForwardMatrix1": true,
+      "ForwardMatrix2": true,
+      "ProfileLookTableDims": true,
+      "ProfileLookTableData": true
+    },
+    "tiff": {
+      "different": 0,
+      "rawpy_vs_tiff": 0,
+      "samples": 96320256
+    }
+  },
+  "with_profile": {
+    "adc_seconds": 3.371,
+    "input": {
+      "bytes": 224599264,
+      "camera": "Panasonic DC-S5M2",
+      "profile": "Adobe Standard",
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 1,
+      "preview_hw": [
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": false,
+      "new_digest": false,
+      "software": "JSR V19.2.1 - ADC roundtrip test"
+    },
+    "same_noise_as_ref": true,
+    "dng": {
+      "bytes": 125534202,
+      "camera": "Panasonic DC-S5M2",
+      "profile": "Adobe Standard",
+      "baseline": "193/100",
+      "orientation": 1,
+      "cfa_hw": [
+        8016,
+        12016
+      ],
+      "compression": 7,
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ],
+        [
+          8016,
+          12016
+        ]
+      ],
+      "missing_profile_codes": [],
+      "private_bytes": 0,
+      "opcode3_bytes": 0,
+      "noise_profile": true,
+      "new_digest": true,
+      "software": "Adobe DNG Converter 18.7 (Windows)"
+    },
+    "vs_jsr": {
+      "before": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "after": {
+        "white": 65535,
+        "black": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cfa": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "visible_hw": [
+          8016,
+          12016
+        ]
+      },
+      "samples": 96320256,
+      "different": 0,
+      "max_delta": 0
+    },
+    "same_as_ref": {
+      "UniqueCameraModel": true,
+      "ColorMatrix1": true,
+      "ColorMatrix2": true,
+      "AnalogBalance": true,
+      "AsShotNeutral": true,
+      "CalibrationIlluminant1": true,
+      "CalibrationIlluminant2": true,
+      "ProfileCalibrationSignature": true,
+      "ProfileName": true,
+      "ProfileHueSatMapDims": true,
+      "ProfileHueSatMapData1": true,
+      "ProfileHueSatMapData2": true,
+      "ProfileEmbedPolicy": true,
+      "ProfileCopyright": true,
+      "ForwardMatrix1": true,
+      "ForwardMatrix2": true,
+      "ProfileLookTableDims": true,
+      "ProfileLookTableData": true
+    }
+  }
+}

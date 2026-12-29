@@ -1,0 +1,27 @@
+{
+  "smoothing_given_measured_grid_and_radius": {
+    "count": 31512,
+    "max": 0.005615234375,
+    "mean": 4.084505505839046e-05,
+    "over_1": 0
+  },
+  "raw_to_dng_print": {
+    "linear_units": {
+      "count": 41760,
+      "max": 737.7968292244541,
+      "mean": 23.466416119520648,
+      "over_1": 39982
+    },
+    "display_mean": 2.6998066587653,
+    "display_p95": 8.175291828793773,
+    "display_max": 83.42801556420234,
+    "n": 41760,
+    "xywh": [
+      1074,
+      1178,
+      120,
+      116
+    ],
+    "method": "DNG output; same measured SPP tone LUT applied for testing only, no fitted brightness adjustment"
+  }
+}

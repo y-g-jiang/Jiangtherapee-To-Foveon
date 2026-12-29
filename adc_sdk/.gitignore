@@ -1,0 +1,5 @@
+/local_runtime/
+__pycache__/
+*.dng
+*.npy
+*.jpg

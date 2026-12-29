@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cache/
+examples/
+qt_runtime/
+adc_sdk/local_runtime/
+*.exe

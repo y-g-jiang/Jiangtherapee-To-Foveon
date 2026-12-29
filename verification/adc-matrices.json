@@ -1,0 +1,68 @@
+{
+  "matrix_white_errors": [
+    [
+      "ColorMatrix1",
+      3,
+      0.0
+    ],
+    [
+      "ColorMatrix2",
+      3,
+      0.0
+    ],
+    [
+      "ColorMatrix3",
+      3,
+      2.220446049250313e-16
+    ],
+    [
+      "ForwardMatrix1",
+      3,
+      1.1102230246251565e-16
+    ],
+    [
+      "ForwardMatrix3",
+      3,
+      1.1102230246251565e-16
+    ],
+    [
+      "ColorMatrix2",
+      4,
+      1.1102230246251565e-16
+    ],
+    [
+      "ColorMatrix1",
+      3,
+      2.220446049250313e-16
+    ]
+  ],
+  "cases": [
+    {
+      "original_planes": 3,
+      "type": "u2",
+      "planes_after_adc": 3,
+      "matrix": "ColorMatrix1",
+      "verified": 73728,
+      "changed_by_color": 73328,
+      "changed_by_tone": 73727
+    },
+    {
+      "original_planes": 3,
+      "type": "f4",
+      "planes_after_adc": 3,
+      "matrix": "ColorMatrix1",
+      "verified": 73728,
+      "changed_by_color": 73329,
+      "changed_by_tone": 73728
+    },
+    {
+      "original_planes": 4,
+      "type": "u2",
+      "planes_after_adc": 4,
+      "matrix": "ColorMatrix1",
+      "verified": 73728,
+      "changed_by_color": 73311,
+      "changed_by_tone": 73726
+    }
+  ]
+}

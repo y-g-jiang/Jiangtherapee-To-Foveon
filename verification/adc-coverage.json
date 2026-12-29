@@ -1,0 +1,533 @@
+{
+  "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+  "config": {
+    "preset": "dp1m",
+    "stage": "final",
+    "decode": "adc",
+    "no_camf_profile": false,
+    "settings": {
+      "exposure": 0.0,
+      "layer_scale": 5807.4043585,
+      "layer_matrix": [
+        0.6192345237723199,
+        0.49887952164387356,
+        -0.11811588188778355,
+        0.3105404533465956,
+        0.65144480876656,
+        0.038019939674494366,
+        0.16823830437578471,
+        0.5368006387758771,
+        0.2949666806632552
+      ],
+      "despeckle": 1.0,
+      "outlier": 4.0,
+      "noise_a": [
+        186.74767516,
+        50.1874272,
+        2.79395938
+      ],
+      "noise_b": [
+        0.27023077,
+        0.14127697,
+        0.16026116
+      ],
+      "noise_c": [
+        3.647e-05,
+        6.276e-05,
+        5.662e-05
+      ],
+      "denoise": 1.0,
+      "radius": 4,
+      "adaptive": 130.0,
+      "spatial": 0.0,
+      "chroma": 1.0,
+      "grid": 0.875,
+      "luma": [
+        0.0664808303,
+        0.1495332271,
+        0.2627066076
+      ],
+      "epsilon": 5.0,
+      "edge": 18.0,
+      "luma_filter": 0.65,
+      "ratio_mix": 0.19459824264,
+      "contrast": 2.6666666666666665,
+      "sharpness": 0.0,
+      "detail_gain": 0.992797658,
+      "threshold": 0.0,
+      "relative_limit": 0.35,
+      "absolute_limit": 1000.0,
+      "highlight": 1.0,
+      "highlight_start": 2500.0,
+      "highlight_width": 950.0,
+      "saturation": 1.0,
+      "rgb_gain": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direction": 0.7,
+      "blend": 1.0,
+      "spp_color": 1.0,
+      "spp_tone": 1.0,
+      "filter_mode": 0,
+      "filter_mix": 1.0,
+      "warmth": 0.0,
+      "tint": 0.0
+    }
+  },
+  "cases": [
+    {
+      "file": "50c3f112462f47279cad103802b815d6.cr2",
+      "ok": true,
+      "model": "Canon EOS 5D Mark II",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 63433206,
+      "pixel_sha256": "879b912f26afb43f887772390b323298243aa67fdc86111a585e11674e85c07b",
+      "shape": [
+        3753,
+        5634,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 90670420,
+      "libraw_equal": true,
+      "mode": "5DII measured pair",
+      "single_file": true,
+      "matches_calibrated_example": true
+    },
+    {
+      "file": "DP1M_CAMF.dng",
+      "ok": true,
+      "model": "Jiangtherapee DP1 Merrill Linear RGB",
+      "matrix": "ColorMatrix1",
+      "decoder": "adc",
+      "verified_samples": 44255232,
+      "pixel_sha256": "53a4120cb28d909bbc42824a9ecb7ca316f1c40fbfbccdf701b90bd8c7a224b0",
+      "shape": [
+        3136,
+        4704,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 75744410,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "f2712374c1c549e9a1cf672cf9d12d0a.raf",
+      "ok": true,
+      "model": "Fujifilm X-H2",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 119443968,
+      "pixel_sha256": "ebd180f1d73ea60b1686c49dbdb547c939b36f4d4fa580c4113f5ad6640394bf",
+      "shape": [
+        5152,
+        7728,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 154760496,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "d4087ea3617b4dc9b2563ffa61b84819.arw",
+      "ok": true,
+      "model": "Sony ILCE-7RM3",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 127680000,
+      "pixel_sha256": "44cd96404067d2b96559ac403df21b754e6b1942a6469cd631e769dd171cdd7b",
+      "shape": [
+        5320,
+        8000,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 161532636,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "P2654496.RW2",
+      "ok": true,
+      "model": "Panasonic DC-S5M2",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 72240192,
+      "pixel_sha256": "6dfca0b2bf517658f7ff4c559dfca8c8fd094d48f22fcaa54605a59e195fbba3",
+      "shape": [
+        4008,
+        6008,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 91981712,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "894A6467.cr3",
+      "ok": true,
+      "model": "Canon EOS R7",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 97636320,
+      "pixel_sha256": "509ef29803e5b4522fd67cc529dadfbaa45adb2acb17d62a756041e64ae2c43c",
+      "shape": [
+        4660,
+        6984,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 110811354,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "_9230059.ORF",
+      "ok": true,
+      "model": "Olympus E-M10 Mark II",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 48330240,
+      "pixel_sha256": "51fdfec4db32d12ec44f958b8e2bde71c2c63dfcd3f9d3993c6bbd9306c4dbd5",
+      "shape": [
+        3472,
+        4640,
+        3
+      ],
+      "preview_hw": [
+        [
+          192,
+          256
+        ],
+        [
+          768,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 50600818,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "_DSC7899.NEF",
+      "ok": true,
+      "model": "Nikon D3200",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 73566528,
+      "pixel_sha256": "ec5da24565b5872a238a7f84f695c581aa9348840855e559a6458c1f511b0433",
+      "shape": [
+        4064,
+        6034,
+        3
+      ],
+      "preview_hw": [
+        [
+          170,
+          256
+        ],
+        [
+          681,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 83163124,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "JCam_20261226_182240_878.dng",
+      "ok": true,
+      "model": "Xiaomi 17 Ultra",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 37601280,
+      "pixel_sha256": "43443e0e4a5a878658ad24ad8815b8e6f99cad3e0f6828161a740619852cb85f",
+      "shape": [
+        3072,
+        4080,
+        3
+      ],
+      "preview_hw": [
+        [
+          193,
+          256
+        ],
+        [
+          770,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 52403006,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "IMG_20260922_195300.dng",
+      "ok": true,
+      "model": "V2547A-vivo-vivo",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 37503360,
+      "pixel_sha256": "3e1eb42170a973294897892412030802d44352ad9832d727a8ad4707952e6d37",
+      "shape": [
+        3064,
+        4080,
+        3
+      ],
+      "preview_hw": [
+        [
+          192,
+          256
+        ],
+        [
+          768,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 51086164,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "53842f978c7f4c3883f0bb13053dd4ea-DxO_DeepPRIME XD3.dng",
+      "ok": true,
+      "model": "Panasonic DC-S5M2",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 72000000,
+      "pixel_sha256": "ee695a5baa681e5171ecf1fa982430b368ef50afeceada0bb6130e83f1a44a54",
+      "shape": [
+        4000,
+        6000,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 97674032,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "e3c6d0ea1dae4cafb6bf1fb04889a7e9.cr2",
+      "ok": true,
+      "model": "Canon PowerShot G16",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 36590232,
+      "pixel_sha256": "3330c0dc55719c27b8b8d1a4be671323a8c334fbf3a4c27fb88381bffa1894b2",
+      "shape": [
+        3031,
+        4024,
+        3
+      ],
+      "preview_hw": [
+        [
+          192,
+          256
+        ],
+        [
+          768,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 55200858,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "IMG20261215112429.dng",
+      "ok": true,
+      "model": "OPPO Find X9 Ultra wide camera 23mm f/1.5",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 149817600,
+      "pixel_sha256": "0122f745cd9e6774b21e19062fc1be108be43270569dd75f610dd1267008973c",
+      "shape": [
+        6120,
+        8160,
+        3
+      ],
+      "preview_hw": [
+        [
+          192,
+          256
+        ],
+        [
+          768,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 164584000,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "JCam_N7V5_20261226_092304_906_8160x6128.dng",
+      "ok": true,
+      "model": "V2547A-vivo-vivo",
+      "matrix": "ForwardMatrix2",
+      "decoder": "adc",
+      "verified_samples": 150013440,
+      "pixel_sha256": "e32aca7250c9d4f351e138f95b4ee9c79882eff4bb3c3dd31676047c261e8620",
+      "shape": [
+        6128,
+        8160,
+        3
+      ],
+      "preview_hw": [
+        [
+          192,
+          256
+        ],
+        [
+          769,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 199380646,
+      "libraw_equal": true,
+      "mode": "generic linear RGB approximation",
+      "single_file": true
+    },
+    {
+      "file": "d17cf36b684c4d3687212d096d133089.x3f",
+      "ok": true,
+      "model": "SIGMA DP1 Merrill",
+      "matrix": "CAMF",
+      "decoder": "camf",
+      "verified_samples": 44255232,
+      "pixel_sha256": "49512739127b1dcc1296e39029d9b0a0161297a4d9b5af0445c276dbe24575c1",
+      "shape": [
+        3136,
+        4704,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 68833886,
+      "libraw_equal": true,
+      "mode": "native DP1 Merrill",
+      "single_file": true
+    }
+  ],
+  "passed": 15
+}

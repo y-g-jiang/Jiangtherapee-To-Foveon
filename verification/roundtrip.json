@@ -1,0 +1,383 @@
+{
+  "source": {
+    "program": "Jiangtherapee-To-Foveon 1.0.0",
+    "input": "E:\\UserData\\bcm18\\Downloads\\50c3f112462f47279cad103802b815d6.cr2",
+    "output": "E:\\Workspaces\\Jiangtherapee-To-Foveon\\verification\\印刷人像-01.dng",
+    "adc_sdk": "E:\\Workspaces\\JSR_ADC_20261220",
+    "adc_shell": "E:\\Workspaces\\JSR_V20_0_1\\adc\\shell.py",
+    "input_bytes": 28633752,
+    "source": {
+      "model": "Canon EOS 5D Mark II",
+      "decode": "adc",
+      "adc_pid": 68312,
+      "active_tlbr": [
+        0,
+        0,
+        3753,
+        5634
+      ],
+      "crop_xywh": [
+        10.0,
+        5.0,
+        5616.0,
+        3744.0
+      ],
+      "orientation": 1,
+      "calibration": "ForwardMatrix2",
+      "neutral": [
+        0.400313,
+        1.0,
+        0.721635
+      ],
+      "black": [
+        4298.0,
+        4298.0,
+        4298.0
+      ],
+      "white": [
+        65535.0,
+        65535.0,
+        65535.0
+      ],
+      "output_black": [
+        4298.0,
+        4298.0,
+        4298.0
+      ],
+      "output_white": [
+        65535.0,
+        65535.0,
+        65535.0
+      ],
+      "cfa": null,
+      "matrix": [
+        [
+          5.165329493017881,
+          -1.3197258324634673,
+          0.3491755348964511
+        ],
+        [
+          -0.0950592307880636,
+          1.3654534927268325,
+          -0.4536920283417104
+        ],
+        [
+          0.08878020973814692,
+          -0.37865996428599646,
+          1.8612180564760434
+        ]
+      ]
+    },
+    "config": {
+      "preset": "standard",
+      "stage": "restore",
+      "decode": "adc",
+      "no_camf_profile": false,
+      "settings": {
+        "exposure": 0.0,
+        "layer_scale": 5807.4043585,
+        "layer_matrix": [
+          0.6192345237723199,
+          0.49887952164387356,
+          -0.11811588188778355,
+          0.3105404533465956,
+          0.65144480876656,
+          0.038019939674494366,
+          0.16823830437578471,
+          0.5368006387758771,
+          0.2949666806632552
+        ],
+        "despeckle": 1.0,
+        "outlier": 4.0,
+        "noise_a": [
+          186.74767516,
+          50.1874272,
+          2.79395938
+        ],
+        "noise_b": [
+          0.27023077,
+          0.14127697,
+          0.16026116
+        ],
+        "noise_c": [
+          3.647e-05,
+          6.276e-05,
+          5.662e-05
+        ],
+        "denoise": 1.0,
+        "radius": 4,
+        "adaptive": 130.0,
+        "spatial": 0.0,
+        "chroma": 1.0,
+        "grid": 0.875,
+        "luma": [
+          0.0664808303,
+          0.1495332271,
+          0.2627066076
+        ],
+        "epsilon": 5.0,
+        "edge": 18.0,
+        "luma_filter": 0.65,
+        "ratio_mix": 0.19459824264,
+        "contrast": 1.0,
+        "sharpness": -2.0,
+        "detail_gain": 0.992797658,
+        "threshold": 0.0,
+        "relative_limit": 0.35,
+        "absolute_limit": 1000.0,
+        "highlight": 1.0,
+        "highlight_start": 2500.0,
+        "highlight_width": 950.0,
+        "saturation": 1.0,
+        "rgb_gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "direction": 0.7,
+        "blend": 1.0
+      }
+    },
+    "compute": {
+      "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+      "wgpu": "0.31.0",
+      "seconds": 0.33193430001847446,
+      "mp_s": 63.70056363208975,
+      "bands": 6,
+      "rows": 640,
+      "halo": 16,
+      "allocation_bytes": 378605312,
+      "dispatches": 36,
+      "passes": [
+        "unpack",
+        "despck",
+        "reduce",
+        "smooth_jt",
+        "restore",
+        "finish"
+      ],
+      "init_seconds": 1.2820858999621123,
+      "scale": 5807.404296875,
+      "sharp_gain": 0.0
+    },
+    "result": {
+      "verified_samples": 63433206,
+      "pixel_sha256": "38efc089969b961e6ab68e1df0eb38fb92bbcfc55f43c60006ee8fac4650c910",
+      "shape": [
+        3753,
+        5634,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ],
+        [
+          683,
+          1024
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 73645684,
+      "libraw_equal": true
+    },
+    "seconds": {
+      "decode": 3.666189600015059,
+      "process": 0.334942499990575,
+      "encode": 1.3120619000401348,
+      "verify": 1.0899373999563977
+    },
+    "shader_sha256": "28ea7fc4f57ecd6fe64a99bed491a24ba8c8854d60ff14cfd9aae3ba18b44add"
+  },
+  "redecode": {
+    "program": "Jiangtherapee-To-Foveon 1.0.0",
+    "input": "E:\\Workspaces\\Jiangtherapee-To-Foveon\\verification\\印刷人像-01.dng",
+    "output": "E:\\Workspaces\\Jiangtherapee-To-Foveon\\verification\\roundtrip.dng",
+    "adc_sdk": "E:\\Workspaces\\JSR_ADC_20261220",
+    "adc_shell": "E:\\Workspaces\\JSR_V20_0_1\\adc\\shell.py",
+    "input_bytes": 73645684,
+    "source": {
+      "model": "Canon EOS 5D Mark II",
+      "decode": "adc",
+      "adc_pid": 27588,
+      "active_tlbr": [
+        0,
+        0,
+        3753,
+        5634
+      ],
+      "crop_xywh": [
+        10.0,
+        5.0,
+        5616.0,
+        3744.0
+      ],
+      "orientation": 1,
+      "calibration": "ForwardMatrix2",
+      "neutral": [
+        0.400313,
+        1.0,
+        0.721635
+      ],
+      "black": [
+        4298.0,
+        4298.0,
+        4298.0
+      ],
+      "white": [
+        65535.0,
+        65535.0,
+        65535.0
+      ],
+      "output_black": [
+        4298.0,
+        4298.0,
+        4298.0
+      ],
+      "output_white": [
+        65535.0,
+        65535.0,
+        65535.0
+      ],
+      "cfa": null,
+      "matrix": [
+        [
+          5.165329493017881,
+          -1.3197258324634673,
+          0.3491755348964511
+        ],
+        [
+          -0.0950592307880636,
+          1.3654534927268325,
+          -0.4536920283417104
+        ],
+        [
+          0.08878020973814692,
+          -0.37865996428599646,
+          1.8612180564760434
+        ]
+      ]
+    },
+    "config": {
+      "preset": "neutral",
+      "stage": "final",
+      "decode": "adc",
+      "no_camf_profile": false,
+      "settings": {
+        "exposure": 0.0,
+        "layer_scale": 5807.4043585,
+        "layer_matrix": [
+          0.6192345237723199,
+          0.49887952164387356,
+          -0.11811588188778355,
+          0.3105404533465956,
+          0.65144480876656,
+          0.038019939674494366,
+          0.16823830437578471,
+          0.5368006387758771,
+          0.2949666806632552
+        ],
+        "despeckle": 1.0,
+        "outlier": 4.0,
+        "noise_a": [
+          186.74767516,
+          50.1874272,
+          2.79395938
+        ],
+        "noise_b": [
+          0.27023077,
+          0.14127697,
+          0.16026116
+        ],
+        "noise_c": [
+          3.647e-05,
+          6.276e-05,
+          5.662e-05
+        ],
+        "denoise": 1.0,
+        "radius": 4,
+        "adaptive": 130.0,
+        "spatial": 0.0,
+        "chroma": 1.0,
+        "grid": 0.875,
+        "luma": [
+          0.0664808303,
+          0.1495332271,
+          0.2627066076
+        ],
+        "epsilon": 5.0,
+        "edge": 18.0,
+        "luma_filter": 0.65,
+        "ratio_mix": 0.19459824264,
+        "contrast": 2.6666666666666665,
+        "sharpness": 0.0,
+        "detail_gain": 0.992797658,
+        "threshold": 0.0,
+        "relative_limit": 0.35,
+        "absolute_limit": 1000.0,
+        "highlight": 1.0,
+        "highlight_start": 2500.0,
+        "highlight_width": 950.0,
+        "saturation": 1.0,
+        "rgb_gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "direction": 0.7,
+        "blend": 0.0
+      }
+    },
+    "compute": {
+      "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+      "wgpu": "0.31.0",
+      "seconds": 0.30549190007150173,
+      "mp_s": 69.21428029696061,
+      "bands": 6,
+      "rows": 640,
+      "halo": 16,
+      "allocation_bytes": 378605312,
+      "dispatches": 36,
+      "passes": [
+        "unpack",
+        "despck",
+        "reduce",
+        "smooth_jt",
+        "restore",
+        "finish"
+      ],
+      "init_seconds": 1.2695664000930265,
+      "scale": 5807.404296875,
+      "sharp_gain": 1.0
+    },
+    "result": {
+      "verified_samples": 63433206,
+      "pixel_sha256": "38efc089969b961e6ab68e1df0eb38fb92bbcfc55f43c60006ee8fac4650c910",
+      "shape": [
+        3753,
+        5634,
+        3
+      ],
+      "preview_hw": [
+        [
+          171,
+          256
+        ]
+      ],
+      "lossless_compression": 7,
+      "linear_raw": 34892,
+      "bytes": 73516172,
+      "libraw_equal": true
+    },
+    "seconds": {
+      "decode": 2.1579973999178037,
+      "process": 0.30717469996307045,
+      "encode": 3.3284152999985963,
+      "verify": 1.1386351000983268
+    },
+    "shader_sha256": "28ea7fc4f57ecd6fe64a99bed491a24ba8c8854d60ff14cfd9aae3ba18b44add"
+  },
+  "same_raw_samples": true
+}

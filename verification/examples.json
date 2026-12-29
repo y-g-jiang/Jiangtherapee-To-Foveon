@@ -1,0 +1,32 @@
+{
+  "5DII_Merrill": {
+    "samples": 63433206,
+    "raw_hash_matches": true,
+    "libraw_equal": true,
+    "panel_07": {
+      "max_code_difference": 0,
+      "different_channels": 0,
+      "samples": 58773
+    }
+  },
+  "5DII_GPU_restore": {
+    "samples": 63433206,
+    "raw_hash_matches": true,
+    "libraw_equal": true
+  },
+  "5DII_GRLS": {
+    "samples": 63433206,
+    "raw_hash_matches": true,
+    "libraw_equal": true
+  },
+  "DP1M_CAMF": {
+    "samples": 44255232,
+    "raw_hash_matches": true,
+    "libraw_equal": true,
+    "panel_07": {
+      "max_code_difference": 0,
+      "different_channels": 0,
+      "samples": 41760
+    }
+  }
+}

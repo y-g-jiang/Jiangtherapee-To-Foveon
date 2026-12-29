@@ -1,0 +1,65 @@
+{
+  "5DII_DP1M_Color": {
+    "size": [
+      5616,
+      3744
+    ],
+    "display_max": 1,
+    "display_different": 430,
+    "display_samples": 63078912,
+    "source_pixel_sha256": "879b912f26afb43f887772390b323298243aa67fdc86111a585e11674e85c07b",
+    "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+    "preview": "预览总耗时 0.000 秒，含显示转换",
+    "icc_tiff": true,
+    "dng_matches": true,
+    "libraw_equal": true,
+    "verified_samples": 63433206
+  },
+  "default_single_dng": true,
+  "default_pixel_sha256": "879b912f26afb43f887772390b323298243aa67fdc86111a585e11674e85c07b",
+  "5DII_Merrill": {
+    "size": [
+      5616,
+      3744
+    ],
+    "display_max": 1,
+    "display_different": 371,
+    "display_samples": 63078912,
+    "source_pixel_sha256": "83bde032e65971f7472a590c011d4ccaadac5900ef33a6109a6714fe6de60ddb",
+    "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+    "preview": "预览总耗时 0.210 秒，含显示转换",
+    "dng_matches": true,
+    "libraw_equal": true,
+    "verified_samples": 63433206
+  },
+  "5DII_GPU_restore": {
+    "size": [
+      5616,
+      3744
+    ],
+    "display_max": 1,
+    "display_different": 294,
+    "display_samples": 63078912,
+    "source_pixel_sha256": "ab6575415d11f5c59a71d4ff76733873fc2c7ce8c12599ff65d4f569d32c43bf",
+    "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+    "preview": "预览总耗时 0.205 秒，含显示转换"
+  },
+  "DP1M_CAMF": {
+    "size": [
+      4704,
+      3136
+    ],
+    "display_max": 0,
+    "display_different": 0,
+    "display_samples": 44255232,
+    "source_pixel_sha256": "43caca712891d128ad3c0b2e53864371199d0f4e4e200ab33adec2de58a93cb4",
+    "device": "NVIDIA GeForce RTX 3090 Ti / Vulkan / DiscreteGPU",
+    "preview": "预览总耗时 0.155 秒，含显示转换",
+    "dng_matches": true,
+    "libraw_equal": true,
+    "verified_samples": 44255232
+  },
+  "controls": 38,
+  "stages": 7,
+  "tested": true
+}

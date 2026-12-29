@@ -1,0 +1,12 @@
+{
+  "cli": "Jiangtherapee-To-Foveon.exe <CR2>",
+  "default_single_dng": true,
+  "matched_dp1m_color": true,
+  "raw_shape": [
+    3753,
+    5634,
+    3
+  ],
+  "raw_bitdepth": 16,
+  "pixel_sha256": "879b912f26afb43f887772390b323298243aa67fdc86111a585e11674e85c07b"
+}

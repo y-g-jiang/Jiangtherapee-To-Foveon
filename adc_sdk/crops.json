@@ -1,0 +1,728 @@
+{
+  "survey": {
+    "Canon": {
+      "total": 39,
+      "different": 10
+    },
+    "FUJIFILM": {
+      "total": 27,
+      "different": 27
+    },
+    "Hasselblad": {
+      "total": 2,
+      "different": 2
+    },
+    "LEICA CAMERA AG": {
+      "total": 6,
+      "different": 0
+    },
+    "Leica Camera AG": {
+      "total": 2,
+      "different": 0
+    },
+    "NIKON CORPORATION": {
+      "total": 31,
+      "different": 31
+    },
+    "OLYMPUS CORPORATION": {
+      "total": 7,
+      "different": 7
+    },
+    "OLYMPUS IMAGING CORP.": {
+      "total": 1,
+      "different": 1
+    },
+    "OM Digital Solutions": {
+      "total": 4,
+      "different": 4
+    },
+    "Panasonic": {
+      "total": 30,
+      "different": 30
+    },
+    "RICOH IMAGING COMPANY, LTD.": {
+      "total": 7,
+      "different": 0
+    },
+    "SAMSUNG": {
+      "total": 2,
+      "different": 2
+    },
+    "SIGMA": {
+      "total": 1,
+      "different": 0
+    },
+    "SONY": {
+      "total": 38,
+      "different": 38
+    },
+    "XIAOYI": {
+      "total": 1,
+      "different": 0
+    }
+  },
+  "tests": [
+    {
+      "source": "Sony_a7_III__default__ISO100_1-5_0EV.arw",
+      "names": [
+        "ILCE-7M3",
+        "Sony ILCE-7M3"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260335,
+        "rawpy_changed": 260335,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260335,
+        "rawpy_changed": 260335,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Nikon_D850__default__ISO100_1-5_0EV.nef",
+      "names": [
+        "NIKON D850",
+        "Nikon D850"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260510,
+        "rawpy_changed": 260510,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260510,
+        "rawpy_changed": 260510,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Canon_EOS_5D_Mark_III__default__ISO100_1-5_0EV.cr2",
+      "names": [
+        "Canon EOS 5D Mark III",
+        "Canon EOS 5D Mark III"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260257,
+        "rawpy_changed": 260257,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260257,
+        "rawpy_changed": 260257,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Panasonic_Lumix_DC-G95__default__ISO200_1-10_0EV.rw2",
+      "names": [
+        "DC-G95",
+        "Panasonic DC-G99"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 252465,
+        "rawpy_changed": 252465,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 252465,
+        "rawpy_changed": 252465,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "OM_System_OM-1__default__ISO200_1-10_0EV.orf",
+      "names": [
+        "OM-1",
+        "OM Digital Solutions OM-1"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 258304,
+        "rawpy_changed": 258304,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 258304,
+        "rawpy_changed": 258304,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Fujifilm_GFX_50S__default__ISO100_1-5_0EV.raf",
+      "names": [
+        "JSR Classic Bayer",
+        "Fujifilm GFX 50S"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260654,
+        "rawpy_changed": 260654,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260654,
+        "rawpy_changed": 260654,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Nikon_Z8__default__ISO100_1-5_0EV.nef",
+      "names": [
+        "NIKON Z 8",
+        "Nikon Z 8"
+      ],
+      "hw": [
+        512,
+        512
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel"
+        ],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260608,
+        "rawpy_changed": 260608,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          256
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 260608,
+        "rawpy_changed": 260608,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Sony_a7_III__default__ISO100_1-5_0EV.arw",
+      "names": [
+        "ILCE-7M3",
+        "Sony ILCE-7M3"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Nikon_D850__default__ISO100_1-5_0EV.nef",
+      "names": [
+        "NIKON D850",
+        "Nikon D850"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Canon_EOS_5D_Mark_III__default__ISO100_1-5_0EV.cr2",
+      "names": [
+        "Canon EOS 5D Mark III",
+        "Canon EOS 5D Mark III"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Panasonic_Lumix_DC-G95__default__ISO200_1-10_0EV.rw2",
+      "names": [
+        "DC-G95",
+        "Panasonic DC-G99"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "OM_System_OM-1__default__ISO200_1-10_0EV.orf",
+      "names": [
+        "OM-1",
+        "OM Digital Solutions OM-1"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Fujifilm_GFX_50S__default__ISO100_1-5_0EV.raf",
+      "names": [
+        "JSR Classic Bayer",
+        "Fujifilm GFX 50S"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Embedded",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel",
+          "ColorMatrix1",
+          "ColorMatrix2",
+          "CalibrationIlluminant1",
+          "CalibrationIlluminant2",
+          "ProfileCalibrationSignature",
+          "ProfileName",
+          "ProfileHueSatMapDims",
+          "ProfileHueSatMapData1",
+          "ProfileHueSatMapData2",
+          "ProfileCopyright",
+          "ForwardMatrix1",
+          "ForwardMatrix2",
+          "ProfileLookTableDims",
+          "ProfileLookTableData"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    },
+    {
+      "source": "Nikon_Z8__default__ISO100_1-5_0EV.nef",
+      "names": [
+        "NIKON Z 8",
+        "Nikon Z 8"
+      ],
+      "hw": [
+        768,
+        1152
+      ],
+      "original": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [
+          "UniqueCameraModel"
+        ],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      },
+      "id_only": {
+        "profile": "Adobe Standard",
+        "n_reference_fields": 18,
+        "different_or_missing": [],
+        "tile_hw": [
+          256,
+          240
+        ],
+        "tiff_changed": 0,
+        "rawpy_vs_tiff_on_output": 0,
+        "rawpy_changed": 0,
+        "same_levels_cfa_hw": true
+      }
+    }
+  ],
+  "libraw": [
+    0,
+    22,
+    1
+  ],
+  "rawpy": "0.27.0",
+  "tifffile": "2025.5.10",
+  "description": "Center crops of real RAWs. Classic 19.2.1 writer with neutral dummy JPEG. No SR. Match against archived ADC outputs."
+}

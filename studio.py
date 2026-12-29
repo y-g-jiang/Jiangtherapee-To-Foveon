@@ -95,6 +95,9 @@ class Studio(QMainWindow):
         self.info=lab('','secondary');self.info.setSizePolicy(QSizePolicy.Ignored,QSizePolicy.Preferred)
         self.info.setAlignment(Qt.AlignRight|Qt.AlignVCenter);row.addWidget(self.info,6)
         row.addWidget(bar(True,13));row.addWidget(btn('','keys','鼠标操作与快捷键    F1',fn=self.guide))
+        row.addWidget(bar(True,13))
+        row.addWidget(btn('★ Star','', '在 GitHub 上给本项目点 Star',role='link',fn=lambda:QDesktopServices.openUrl(QUrl('https://github.com/y-g-jiang/Jiangtherapee-To-Foveon'))))
+        row.addWidget(btn('♥ 捐助','', '捐助支持后续开发（二维码）',role='link',fn=lambda:QDesktopServices.openUrl(QUrl('https://github.com/y-g-jiang/Support_Me_QR_Code'))))
         self.keys=[]
         for seq,fn in [('Ctrl+O',self.browse),('Ctrl+S',self.quick_export),('Ctrl+Shift+S',self.export_dialog),('Ctrl+Z',lambda:self.undo_redo(False)),
                          ('Ctrl+Y',lambda:self.undo_redo(True)),('Ctrl+Shift+Z',lambda:self.undo_redo(True)),('Ctrl+0',self.canvas.fit),

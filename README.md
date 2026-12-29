@@ -1,8 +1,15 @@
 # Jiangtherapee-To-Foveon
 
+[![Star this repo](https://img.shields.io/badge/%E2%AD%90%20Star-this%20repo-ffd24a?style=flat-square)](https://github.com/y-g-jiang/Jiangtherapee-To-Foveon) [![Donate](https://img.shields.io/badge/%E2%9D%A4%20Donate-Support_Me_QR_Code-ff6b6b?style=flat-square)](https://github.com/y-g-jiang/Support_Me_QR_Code)
+
 Windows x64 · 桌面界面和控制台 1.3
 
 > **仓库说明（2026-12-30）**：本仓库含源码、预设、验证记录，以及 ADC SDK 适配器 `adc_sdk/` 和 DNG 目录工具 `adc_shell/shell.py`。预编译 EXE 与 `qt_runtime/`（PySide6 桌面组件）见 GitHub Releases，大型 `examples/` 样片未入库。`adc_sdk/local_runtime/` 的 Adobe DNG Converter 18.7 运行时文件未随仓库分发，需自备后放入该目录（清单与 SHA-256 见 `adc_sdk/runtime_files.py`）。
+
+## Star 与捐助
+
+如果这个项目对你有帮助，欢迎到 [GitHub 给本项目点 Star](https://github.com/y-g-jiang/Jiangtherapee-To-Foveon)，或 [捐助支持后续开发](https://github.com/y-g-jiang/Support_Me_QR_Code)。
+
 
 ## 拖入原片，直接导出 DNG
 

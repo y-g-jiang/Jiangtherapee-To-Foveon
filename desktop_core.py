@@ -16,7 +16,7 @@ STAGE_LABELS=['线性解码','去斑','平滑底色','补回明暗','局部反�
 PRESETS={'dp1m':'适马 DP1 Merrill','standard':'保留原色','restore':'恢复明暗','quiet':'柔和','detail':'细节增强','clean':'纯净降噪','neutral':'原始解码'}
 DECODERS={'adc':'ADC  完整线性解码','wgpu':'wgpu  解拜尔','grl-s':'GRL-S  神经网络'}
 TYPES=set('.3fr .arq .arw .bay .cap .cr2 .cr3 .crw .dcr .dcs .dng .drf .eip .erf .fff .gpr .iiq .k25 .kdc .mdc .mef .mos .mrw .nef .nrw .orf .ori .pef .ptx .pxn .r3d .raf .raw .rw2 .rwl .rwz .sr2 .srf .srw .x3f'.split())
-def cfg(preset='dp1m',stage='final',decoder='adc',params=None,skip=False):
+def cfg(preset='dp1m',stage='final',decoder='grl-s',params=None,skip=False):
     if preset not in PRESETS or stage not in STAGES or decoder not in DECODERS:raise ValueError('未知的预设、处理节点或解码方式')
     if type(skip)!=bool or (params is not None and not isinstance(params,dict)):raise ValueError('参数格式错误')
     return dict(preset=preset,stage=stage,decode=decoder,settings=pp.settings(preset,params),no_camf_profile=skip)
@@ -27,7 +27,7 @@ def load_cfg(path):
     d=d.get('config',d)
     if isinstance(d,dict) and set(d)<=set(pp.SPEC):d={'settings':d}
     if not isinstance(d,dict) or set(d)-{'preset','stage','settings','decode','no_camf_profile'}:raise ValueError('参数文件中含有未知选项')
-    return cfg(d.get('preset','dp1m'),d.get('stage','final'),d.get('decode','adc'),d.get('settings'),d.get('no_camf_profile',False))
+    return cfg(d.get('preset','dp1m'),d.get('stage','final'),d.get('decode','grl-s'),d.get('settings'),d.get('no_camf_profile',False))
 def args(c,**kw):
     return SimpleNamespace(params=c['settings'],preset=c['preset'],stage=c['stage'],decode=c['decode'],
         no_camf_profile=c['no_camf_profile'],rows=640,quiet=True,**kw)

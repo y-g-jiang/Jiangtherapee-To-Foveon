@@ -15,7 +15,7 @@ Windows x64 · 桌面界面和控制台 1.3
 
 [打开桌面版](Jiangtherapee-To-Foveon-GUI.exe)　[默认界面](verification/studio-default.png)　[三通道样片](examples/5DII_DP1M_Color.dng)
 
-1. 拖入一张 RAW。默认使用 ADC 完整线性解码，预设为「适马 DP1 Merrill」。颜色匹配和实测影调均为 100%，创意滤镜关闭。
+1. 拖入一张 RAW。默认使用 GRL-S 神经网络解拜尔，预设为「适马 DP1 Merrill」。颜色匹配和实测影调均为 100%，创意滤镜关闭。
 2. 保持第 7 步「最终输出」，点击「导出 DNG」或按 Ctrl+S。默认只生成一份 16 位三通道 Linear DNG，附带内嵌预览，保留原生像素间距。直接把文件拖到控制台 EXE 图标也可以使用这套默认值。
 3. 需要指定路径或添加 TIFF、预览 JPEG、参数报告时，点导出按钮旁的箭头或按 Ctrl+Shift+S。若查看前六步并导出，文件只包含所选节点前已完成的处理。
 
@@ -157,7 +157,7 @@ view 和 steps 的参数依次是起点 X、起点 Y、宽、高、整数放大�
 
 ## 实现
 
-1. 调用本机 JSR 的 ADC 18.7 SDK。默认 --decode adc 直接解出线性相机 RGB。--decode wgpu 让 ADC 解包拜尔原始马赛克，由 WGSL 计算 5×5 插值、拉普拉斯校正与方向选择。--decode grl-s 使用同一份 ADC 传感器输入，原始 GRL-S 权重、PyTorch CUDA、每块 512 像素核心加 64 像素边界。两种自选解码限定标准 2×2 拜尔。部分额外黑位、线性化和光学指令需要用默认 ADC。所有模式都不以 JPEG 为起点。
+1. 调用本机 JSR 的 ADC 18.7 SDK。默认 --decode grl-s 使用同一份 ADC 传感器输入，原始 GRL-S 权重、PyTorch CUDA、每块 512 像素核心加 64 像素边界。--decode adc 直接解出线性相机 RGB。--decode wgpu 让 ADC 解包拜尔原始马赛克，由 WGSL 计算 5×5 插值、拉普拉斯校正与方向选择。两种自选解码限定标准 2×2 拜尔。部分额外黑位、线性化和光学指令需要用 ADC 解码。所有模式都不以 JPEG 为起点。
 2. 每张使用 ADC 在当前数值域报告的黑白电平、有效区、默认裁切、CFA 和拍摄白平衡。从 ADC 输出的主目录和 RAW 目录读取颜色信息。优先选择有效的 ForwardMatrix，缺失或无效时使用 ColorMatrix，均按 2、1、3 的顺序尝试。ColorMatrix 路径合并通道平衡、相机校准和拍摄白点，再用 Bradford 色适应转到 D65。变换到线性 RGB 后用此前 DP1 Merrill 的 CAMF 逆矩阵构造估算三层。输出回到原相机响应坐标，保留 ADC 提供的相机标定、白平衡、方向、拍摄信息和适用的镜头指令。默认矩阵没有双光源插值。多于三通道的彩色输入通过满秩矩阵降到三个工作通道，用对应的线性 RGB 标定写回。线性输入若带查找表或逐行列黑位，按分带处理。无法得到有效三色变换、仍留有必须先执行的校正指令或回读失败时会停止导出。
 3. DP1 Merrill 的 TRUE + CAMF 第四版 X3F 经本地独立解码读取实际三层，做遮光区估黑、坏点和随光圈和对焦距离变化的平场校正。与之前 ISO 100、F5.6、记录物距和自定义白平衡匹配的样片还使用独立均匀平场测得的 147×98 残差表与通道增益。原生层输入不需要估算三层。输出为线性 sRGB 基色的 DNG，ADC 负责封装。当前只验证了 DP1 Merrill 这张实拍。其他 X3F 格式不保证支持。
 4. 六个 wgpu FP32 计算阶段依次完成解包与三层映射、去斑、平滑网格采样、三层联合滤波、方向明暗与反差、限幅锐化和输出打包。每带只上传一次，回读一次。网格相位用整数对齐。三层共用权重，方差为 a + b |p| + c p²，亮侧增益为 1 + k(r − 1)，暗侧为 1 / [1 + k(1/r − 1)]。明暗比稳定常数为 5，滤波分量占约 19.46%。末级以三通道和的 3×3 残差求细节，按原比例回加，默认同时限于 35% 及 1000 个工作码值。
@@ -189,5 +189,5 @@ view 和 steps 的参数依次是起点 X、起点 Y、宽、高、整数放大�
 
 重新编译本地入口可运行 [build.ps1](build.ps1)。在项目目录下用本机的 Python 3.10 运行 verify_examples.py 即可重验成品。如要回放中间数据，tests.py 和 verify_reference.py 接受同一个参数 `E:/Workspaces/Sony-PixelShift-20261229/spp/binary/proof`。只跑合成自检可直接用控制台的 --check。
 
-本程序按本机安装环境运行。EXE 为控制台入口，同目录的 Python、WGSL 和标定文件须保留。解释器默认取本机 Python 3.10，可通过 JTF_PYTHON 覆盖。ADC 适配器在 adc_sdk/，DNG 目录工具在 adc_shell/shell.py；可用环境变量 JTF_ADC_SDK、JTF_ADC_SHELL 覆盖。adc_sdk 需要的 Adobe DNG Converter 18.7 运行时（local_runtime/）未随仓库分发，请自备并放到 adc_sdk/local_runtime/。GRL-S 额外读取 E:/Workspaces/S5-four-1227，可用 JTF_GRL 改路径。仓库不分发 GRL 模型或 SPP。
+本程序按本机安装环境运行。EXE 为控制台入口，同目录的 Python、WGSL 和标定文件须保留。解释器默认取本机 Python 3.10，可通过 JTF_PYTHON 覆盖。ADC 适配器在 adc_sdk/，DNG 目录工具在 adc_shell/shell.py；可用环境变量 JTF_ADC_SDK、JTF_ADC_SHELL 覆盖。adc_sdk 需要的 Adobe DNG Converter 18.7 运行时（local_runtime/）未随仓库分发，请自备并放到 adc_sdk/local_runtime/。默认解码 GRL-S 额外读取 E:/Workspaces/S5-four-1227，可用 JTF_GRL 改路径；没有 GRL-S 权重或 CUDA 时请用 --decode adc 或 --decode wgpu。仓库不分发 GRL 模型或 SPP。
 

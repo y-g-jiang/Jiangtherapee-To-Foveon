@@ -13,12 +13,12 @@ def parse_value(key,v):
     if isinstance(d,list):return [float(x) for x in v.split(',')]
     return type(d)(v)
 def parse():
-    p=argparse.ArgumentParser(prog='Jiangtherapee-To-Foveon',description='默认 ADC 完整线性解码 → DP1 Merrill 色彩与影调 → 16 位三通道 DNG。保留原生像素间距。',formatter_class=argparse.RawTextHelpFormatter)
+    p=argparse.ArgumentParser(prog='Jiangtherapee-To-Foveon',description='默认 GRL-S 神经网络解拜尔 → DP1 Merrill 色彩与影调 → 16 位三通道 DNG。保留原生像素间距。',formatter_class=argparse.RawTextHelpFormatter)
     p.add_argument('inputs',nargs='*',help='单张或多张 RAW。省略输出时在原片旁生成 .JTF.dng')
     p.add_argument('-o','--output',help='单张指定 .dng 或批量指定输出目录')
     p.add_argument('--preset',choices=PRESETS,default=None,help='dp1m 适马色彩和影调（默认） / standard 保留原色 / restore 补回 / quiet 柔和 / detail 细节 / clean 降噪 / neutral 原解码')
     p.add_argument('--stage',choices=STAGES,help='选定最终输出的处理节点')
-    p.add_argument('--decode',choices=['adc','wgpu','grl-s'],help='默认 ADC 线性解码。wgpu 使用 ADC 原始 CFA 和 GPU 5×5 解拜尔。grl-s 调用本机模型。DP1 Merrill 自动用 CAMF')
+    p.add_argument('--decode',choices=['adc','wgpu','grl-s'],help='默认 GRL-S 神经网络解拜尔。adc 使用 ADC 完整线性解码。wgpu 使用 ADC 原始 CFA 和 GPU 5×5 解拜尔。DP1 Merrill 自动用 CAMF')
     p.add_argument('--no-camf-profile',action='store_true',help='停用匹配本机样片参数的 DP1M 附加平场')
     p.add_argument('--gpu',type=int,default=0,help='设备序号，默认优先独立显卡')
     p.add_argument('--devices',action='store_true',help='列出 wgpu 设备')
@@ -50,7 +50,7 @@ def parse():
             if set(cfg)<=set(SPEC):cfg={'settings':cfg}
             else:p.error('JSON 有未知选项')
     arg.no_camf_profile=arg.no_camf_profile or cfg.get('no_camf_profile',False)
-    arg.stage=arg.stage or cfg.get('stage','final');arg.decode=arg.decode or cfg.get('decode','adc')
+    arg.stage=arg.stage or cfg.get('stage','final');arg.decode=arg.decode or cfg.get('decode','grl-s')
     if arg.stage not in STAGES or arg.decode not in ['adc','wgpu','grl-s']:p.error('配置内的解码或输出节点无效')
     apply_preset=arg.preset is not None
     arg.preset=arg.preset or cfg.get('preset','dp1m')
